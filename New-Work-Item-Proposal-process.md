@@ -16,6 +16,8 @@ Submit your proposal as an email to the ITI Planning Committee co-chairs.
 
 It is strongly recommended that the proposal includes the name of an editor for the proposal should it be selected for development.
 
+# Processing of your New Work Item Proposal
+
 ITI uses [continuous development of work items](https://wiki.ihe.net/index.php/Continuous_Development_Process). You can find the current ITI work item lists on the [ITI Dashboard](https://github.com/IHE/IT-Infrastructure/projects/2)
 
 Once received, some email discussions will be used to refine the proposal to meet the above description of a proper proposal.
