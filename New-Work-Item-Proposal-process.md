@@ -16,7 +16,7 @@ Submit your proposal as an email to the ITI Planning Committee co-chairs.
 
 It is strongly recommended that the proposal includes the name of an editor for the proposal should it be selected for development.
 
-ITI uses [continuous development of a work item](page https://wiki.ihe.net/index.php/Continuous_Development_Process). You can find the current ITI work item lists on the [ITI Dashboard](https://github.com/IHE/IT-Infrastructure/projects/2)
+ITI uses [continuous development of work items](https://wiki.ihe.net/index.php/Continuous_Development_Process). You can find the current ITI work item lists on the [ITI Dashboard](https://github.com/IHE/IT-Infrastructure/projects/2)
 
 Once received, some email discussions will be used to refine the proposal to meet the above description of a proper proposal.
 1. during a monthly ITI Planning decision meeting  the brief proposal discussed and is placed in  "Under assessment by Planning".  Further refinement may be needed if the ITI Planning committee can't come to an understanding of what the problem is or what the needs are.
