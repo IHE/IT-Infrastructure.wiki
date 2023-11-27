@@ -5,7 +5,8 @@ It is undetermined how many new work items we will be able to pick up in any qua
 New Work Item proposals can be submitted starting with a [brief proposal template](https://github.com/IHE/IT-Infrastructure/blob/master/Proposals/IHE_Profile_Proposal_Template-Brief.docx) for a new IHE Profile and/or White Paper to be considered for development by ITI.
 
 Submit your proposal as an email to the ITI Planning Committee co-chairs.
-* JohnMoehrke@gmail.com
+* [Luke Duncan](lduncan@path.org)
+* [Steve Nichols](Steven.Nichols@ge.com)
 
 # This proposal addresses the following:
 
