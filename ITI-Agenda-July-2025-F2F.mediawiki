@@ -1,0 +1,379 @@
+This 4-days meeting is to move forward all the current work items in the continuous development cycle. The [[https://github.com/orgs/IHE/projects/8 ITI Project Planning Board]]
+
+Meeting Location
+- RSNA Headquarters
+
+Breakfast and Lunch will not be provided.
+
+Teams information for this meeting is:
+
+TBD (Sarah)
+
+== Agenda & Minutes ==
+
+All times listed are tentative and may be revised during the meeting; refresh often.
+
+=== Monday, 14 July 2025===
+{| class="wikitable"
+|+ Day 1: Monday, 14 July 2025
+|-
+! style="width: 10%" | Time
+Virtual 
+(CST, UTC&minus;06:00)
+! style="width: 10%" | Leads
+! style="width: 25%" | Activity
+! style="width: 55%" | Notes
+|-
+| style="text-align: center" | 8:30 <font style="font-variant: small-caps">am</font>&ndash;9:00 <font style="font-variant: small-caps">am</font>
+| style="text-align: center" | Luke / John / Oliver / Steve
+| id="02-25-0830" | 
+* Introductions and Agenda Review
+** Introductions
+** Sponsor Communications
+*** https://www.ihe.net/about_ihe/patent_disclosure_process/
+** Agenda Review
+** Decision Making and Goals
+** Author commitments
+*** wiki updates, T-cons, F2F participation, ...
+** continuous development:   [[https://wiki.ihe.net/index.php/ITI_Continuous_Development Continuous Development]]
+* Public Comment Review
+** CP Ballot (Sex and Gender, and XCA/MHDS) - 
+* Continuing development or Public Comment
+** VHL - https://github.com/IHE/ITI.VHL
+** Deidentification Handbook - https://github.com/IHE/ITI.DeIdHandbook
+** XCDR Endpoint Addressing?
+* other projects
+** IPS Joint work assignments
+** QEDm align with IPA?
+* Update existing IG, due to new publisher or bug reports
+** Plain Language - https://github.com/IHE/publications/issues/534
+** BALP - as it throws warnings about pattern in all other IGs
+
+| style="text-align: left" | 
+
+''Participants'':
+''Minutes'':
+
+|-
+| style="text-align: center" | 9:00 <font style="font-variant: small-caps">am</font>&ndash;10:00 <font style="font-variant: small-caps">am</font>
+| style="text-align: center" | John / Alan
+| id="02-25-0830" | De-Identification Handbook
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 10:00 <font style="font-variant: small-caps">am</font>&ndash;11:00 <font style="font-variant: small-caps">am</font>
+| style="text-align: center" |  Alessia
+| id="02-25-0830" | CP: XCA Federation of MHDS Community
+How do we integrate
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 11:00 <font style="font-variant: small-caps">am</font>&ndash;12:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Steve
+| id="02-25-0830" | CP: Sex and Gender
+How do we integrate
+
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 12:00 <font style="font-variant: small-caps">pm</font>&ndash;1:30 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | all
+| id="02-25-0830" | Lunch
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 1:30 <font style="font-variant: small-caps">pm</font>&ndash;3:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | John
+| id="02-25-0830" | GitHub issues and PR
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 3:00 <font style="font-variant: small-caps">pm</font>&ndash;5:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Carl
+| id="02-25-0830" | Verifiable Health Links
+| style="text-align: left" | 
+
+|}
+
+=== Tuesday, 15 July 2025 ===
+{| class="wikitable"
+|+ Day 2: Tuesday, 15 July 2025
+|-
+! style="width: 10%" | Time
+Virtual 
+(CST, UTC&minus;06:00)
+! style="width: 10%" | Leads
+! style="width: 25%" | Activity
+! style="width: 55%" | Notes
+|-
+| style="text-align: center" | 8:30 <font style="font-variant: small-caps">am</font>&ndash;10:00 <font style="font-variant: small-caps">am</font>
+| style="text-align: center" | John / Alan
+| id="02-25-0830" | De-Identification Handbook
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 10:00 <font style="font-variant: small-caps">am</font>&ndash;12:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Sarah
+| id="02-25-0830" | CP Ballot resolution
+CP Processing
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 12:00 <font style="font-variant: small-caps">pm</font>&ndash;1:30 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | all
+| id="02-25-0830" | Lunch
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 1:30 <font style="font-variant: small-caps">am</font>&ndash;3:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | 
+| id="02-25-0830" | tbd
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 3:00 <font style="font-variant: small-caps">pm</font>&ndash;5:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | 
+| id="02-25-0830" | tbd
+| style="text-align: left" | 
+|}
+
+=== Wednesday, 16 July 2025===
+{| class="wikitable"
+|+ Day 3: Wednesday, 16 July 2025
+|-
+! style="width: 10%" | Time
+Virtual 
+(CST, UTC&minus;06:00)
+! style="width: 10%" | Leads
+! style="width: 25%" | Activity
+! style="width: 55%" | Notes
+|-
+| style="text-align: center" | 8:30 <font style="font-variant: small-caps">am</font>&ndash;10:00<font style="font-variant: small-caps">am</font>
+| style="text-align: center" | 
+| id="02-25-0830" | tbd
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 10:00 <font style="font-variant: small-caps">am</font>&ndash;12:00<font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Carl
+| id="02-25-0830" | VHL
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 10:00 <font style="font-variant: small-caps">am</font>&ndash;12:00<font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Steve
+| id="02-25-0830" | Marketing
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 12:00 <font style="font-variant: small-caps">pm</font>&ndash;1:30 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | all
+| id="02-25-0830" | Lunch
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 1:30 <font style="font-variant: small-caps">pm</font>&ndash;2:00<font style="font-variant: small-caps">pm</font>
+| style="text-align: center" |  John / PCC / QRPH
+| id="02-25-0830" | IPS Joint Assignments
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 2:00 <font style="font-variant: small-caps">pm</font>&ndash;3:00<font style="font-variant: small-caps">pm</font>
+| style="text-align: center" |  John 
+| id="02-25-0830" | IG Publisher (Open to All)
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 3:00 <font style="font-variant: small-caps">pm</font>&ndash;5:00<font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | All
+| id="02-25-0830" | Joint Domain Meeting 
+| style="text-align: left" | 
+
+
+|}
+
+=== Thursday, 17 July 2025===
+{| class="wikitable"
+|+ Day 4: Thursday, 17 July 2025
+|-
+! style="width: 10%" | Time
+Virtual 
+(CST, UTC&minus;06:00)
+! style="width: 10%" | Leads
+! style="width: 25%" | Activity
+! style="width: 55%" | Notes
+|-
+| style="text-align: center" | 8:30 <font style="font-variant: small-caps">am</font>&ndash;10:00<font style="font-variant: small-caps">am</font>
+| style="text-align: center" | John / Alan
+| id="02-25-0830" | De-Identification Handbook
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 10:00 <font style="font-variant: small-caps">am</font>&ndash;11:00 <font style="font-variant: small-caps">am</font>
+| style="text-align: center" | Carl
+| id="02-25-0830" | VHL
+| style="text-align: left" | 
+|-
+| style="text-align: center" | 11:00 <font style="font-variant: small-caps">am</font>&ndash;12:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Sarah
+| id="02-25-0830" |  CP Processing
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 12:00 <font style="font-variant: small-caps">pm</font>&ndash;1:30 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | all
+| id="02-25-0830" | Lunch
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 1:30 <font style="font-variant: small-caps">pm</font>&ndash;3:30 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Luke / Oliver / John / Steve
+| id="02-25-0830" | 
+* review approve milestones
+* Joint Tech/Planning 
+** presentation assignments for released work items
+** should IGs, supplements, or TF be updated based on publisher-cleanup or CPs
+** ITI Update for IHE International newsletter
+** Select new Work Items
+* Board Report
+* AOB
+* Closing
+| style="text-align: left" | 
+
+|-
+| style="text-align: center" | 3:30 <font style="font-variant: small-caps">pm</font>&ndash;5:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" | Daniel / Matt
+| id="02-25-0830" |  Connectathon Testing development planning
+* [[https://docs.google.com/spreadsheets/d/1mSbUn7V5ER7aowhOO8tjcImImFapiu_FPA2DVXC58Ps/edit?usp=sharing ITI Tests to review spreadsheet]]
+| style="text-align: left" | 
+|}
+
+=== Friday, 2 May 2025===
+
+No meeting Friday. Joint Planning / Tech agenda moved to Thursday afternoon.
+
+
+{| class="wikitable"
+|+ Day 5: Friday, 2 May 2025
+|-
+! style="width: 10%" | Time
+Virtual 
+(CST, UTC&minus;06:00)
+! style="width: 10%" | Leads
+! style="width: 25%" | Activity
+! style="width: 55%" | Notes
+|-
+| style="text-align: center" | 8:30  <font style="font-variant: small-caps">am</font>&ndash;12:00 <font style="font-variant: small-caps">pm</font>
+| style="text-align: center" |  
+| id="02-25-0830" | 
+
+
+| style="text-align: left" | 
+
+|}
+[[Category:Agenda]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
